@@ -1,0 +1,3 @@
+[journal]
+dir = "~/meworg/journal/daily"
+file_format = "%Y-%m-%d"

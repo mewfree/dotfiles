@@ -73,3 +73,7 @@ stow helix
 #+begin_src bash :results silent
 stow opencode
 #+end_src
+
+#+begin_src bash :results silent
+stow clignote
+#+end_src
