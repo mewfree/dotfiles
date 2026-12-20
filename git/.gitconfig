@@ -8,6 +8,7 @@
     rebase = true
 [init]
     defaultBranch = main
+	defaultObjectFormat = sha256
 [commit]
     gpgsign = true
 [gpg]
